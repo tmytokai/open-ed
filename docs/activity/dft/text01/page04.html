@@ -136,22 +136,14 @@ $\lfloor\rfloor$ を<a href="https://ja.wikipedia.org/wiki/%E5%BA%8A%E9%96%A2%E6
 
 \begin{align*}
 f[i]
-&= \sum_{k=0}^{ \lfloor \frac{\textrm{N}}{2} \rfloor } f_k[i] \\[5pt]
-&= a_0 + \sum_{k=1}^{ \lfloor \frac{\textrm{N}}{2} \rfloor }
-\left \{
-a_k \cdot \cos \left ( k \cdot \frac{2\pi}{\textrm{N}} \cdot i + \phi_k \right )
-\right \} \\
-\end{align*}
-
-<p>
-または
-</p>
-
-\begin{align*}
-f[i]
+&= \sum_{k=0}^{ \lfloor \frac{\textrm{N}}{2} \rfloor } f_k[i] \\[10pt]
 &= a_0 + \sum_{k=1}^{ \lfloor \frac{\textrm{N}}{2} \rfloor }
 \left \{
 a_k \cdot \cos \left ( \frac{2\pi}{\textrm{T}_k} \cdot i + \phi_k \right )
+\right \} \\[10pt]
+&= a_0 + \sum_{k=1}^{ \lfloor \frac{\textrm{N}}{2} \rfloor }
+\left \{
+a_k \cdot \cos \left ( k \cdot \frac{2\pi}{\textrm{N}} \cdot i + \phi_k \right )
 \right \}
 \end{align*}
 
